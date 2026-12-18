@@ -1,14 +1,10 @@
 <img src="PacaAnim.gif" alt="Paca Plays the Guitar" width="400" />
 
-# Tanner Tucci
+I build software for the systems people actually depend on.
 
-**Software & Systems Engineer | Applications · Infrastructure · Integration · Automation**
+My work spans internal applications, automation, networking, and hardware-software integration, from production technology environments to tools that simplify technical operations.
 
-I'm a Portland-based engineer working across software development, systems integration, networking, and automation.
-
-I build applications and tools that connect software with real operational systems. My background spans enterprise technology, internal tooling, technical troubleshooting, and production environments.
-
-I enjoy understanding how complex systems work across layers and making them more reliable, maintainable, and useful.
+I'm interested in how complex systems fit together, where they fail, and how to make them easier to understand, operate, and maintain.
 
 ## Technical Stack
 
