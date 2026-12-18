@@ -1,33 +1,14 @@
-<table>
-  <tr>
-    <td width="42%" valign="middle">
-      <img
-        src="PacaAnim.gif"
-        alt="Paca Plays the Guitar"
-        width="350"
-      />
-    </td>
-    <td width="58%" valign="middle">
-      <h3>Software · Systems · Integration · Automation</h3>
+<img src="PacaAnim.gif" alt="Paca Plays the Guitar" align="left" width="350" />
 
-      <p>
-        I build software for the systems people actually depend on.
-      </p>
+### Software · Systems · Integration · Automation
 
-      <p>
-        My work spans internal applications, automation, networking,
-        and hardware-software integration, from production technology
-        environments to tools that simplify technical operations.
-      </p>
+I build software for the systems people actually depend on.
 
-      <p>
-        I'm interested in how complex systems fit together, where
-        they fail, and how to make them easier to understand,
-        operate, and maintain.
-      </p>
-    </td>
-  </tr>
-</table>
+My work spans internal applications, automation, networking, and hardware-software integration, from production technology environments to tools that simplify technical operations.
+
+I'm interested in how complex systems fit together, where they fail, and how to make them easier to understand, operate, and maintain.
+
+<br clear="all" />
 
 ## Technical Stack
 
