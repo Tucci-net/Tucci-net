@@ -1,4 +1,10 @@
-<img src="PacaAnim.gif" alt="Paca Plays the Guitar" align="left" width="350" />
+<img
+  src="PacaAnim.gif"
+  alt="Paca Plays the Guitar"
+  align="left"
+  width="350"
+  hspace="16"
+/>
 
 ### Software · Systems · Integration · Automation
 
