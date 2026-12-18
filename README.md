@@ -27,6 +27,6 @@ I enjoy understanding how complex systems work across layers and making them mor
 
 **Also working with:** REST APIs · SQL · GitHub Actions · Networked Systems · Technical Documentation
 
-## Find Me Here
+### Find Me Here
 
 [Portfolio](https://tannertucci.dev/) · [LinkedIn](https://www.linkedin.com/in/tanner-tucci/) · [Email](mailto:tctucci13@outlook.com) · [Codepen](https://codepen.io/Tucci-net) · [Pacapunk](https://pacapunk.net/)
