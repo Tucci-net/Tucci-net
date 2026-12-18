@@ -113,10 +113,4 @@ I like taking things apart, understanding how they work, and finding ways to mak
 
 ## Find Me Here
 
-[<img src="https://tannertucci.dev/favicon.svg" alt="Engineering Portfolio" height="40"/>](https://tannertucci.dev/)
-&nbsp;&nbsp;
-[<img src="https://pacapunk.net/assets/Pacalogo.png" alt="PacaPunk" height="40"/>](https://pacapunk.net/)
-&nbsp;&nbsp;
-[<img src="https://img.shields.io/badge/CodePen-000000?style=for-the-badge&logo=codepen&logoColor=white" alt="CodePen"/>](https://codepen.io/Tucci-net)
-
 **[Portfolio](https://tannertucci.dev/) · [LinkedIn](https://www.linkedin.com/in/tanner-tucci/) · [Email](mailto:tctucci13@outlook.com)**
