@@ -1,10 +1,6 @@
-<img
-  src="PacaAnim.gif"
-  alt="Paca Plays the Guitar"
-  align="left"
-  width="350"
-  hspace="16"
-/>
+<p align="left">
+  <img src="PacaAnim.gif" alt="Paca Plays the Guitar" width="350" />
+</p>
 
 ### Software · Systems · Integration · Automation
 
@@ -13,8 +9,6 @@ I build software for the systems people actually depend on.
 My work spans internal applications, automation, networking, and hardware-software integration, from production technology environments to tools that simplify technical operations.
 
 I'm interested in how complex systems fit together, where they fail, and how to make them easier to understand, operate, and maintain.
-
-<br clear="all" />
 
 ## Technical Stack
 
